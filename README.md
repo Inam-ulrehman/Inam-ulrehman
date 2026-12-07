@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Inam Ul Rehman — Solutions Architect, IoT & E-commerce. 12 years experience, 3.5 years as founder." width="100%"/></picture>
+<picture><source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" alt="Inam Ul Rehman — Solutions Architect, IoT & E-commerce. BSc Computer Science, University of Birmingham; Diploma in Computer Science, KIPS College. 12 years experience, 3.5 years as founder." width="100%"/></picture>
 
 <img src="./assets/status.svg" alt="Open to work · Remote · Waterloo / GTA" height="28"/> &nbsp; <a href="./Inam-Ul-Rehman-Resume.pdf"><img src="./assets/btn-resume.svg" alt="Download resume" height="28"/></a> <a href="https://inamwebsolutions.ca"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="28"/></a> <a href="https://linkedin.com/in/inam-ul-rehman"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="28"/></a> <a href="mailto:inam6530@hotmail.com"><img src="./assets/btn-email.svg" alt="Email" height="28"/></a>
 
@@ -24,4 +24,8 @@ I build production systems end-to-end: from industrial hardware, through cloud i
 
 <br/>
 
-<picture><source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg"><img src="./assets/stack.svg" alt="Stack — Front-end: React, Next.js, TypeScript, Tailwind CSS, Redux. Back-end: Node.js, Express, Python, REST APIs. Applied AI: OpenAI API, Anthropic API, Grok API, RAG, fine-tuning, Ollama. Data: PostgreSQL, MongoDB Atlas, SQL, SQLite. Cloud: AWS, WebSocket, queues, PM2. Industrial/IoT: PLC, Modbus, embedded Linux, OTA. Integrations: Stripe, PayPal, Twilio, webhooks. Education: BSc Computer Science, University of Birmingham." width="100%"/></picture>
+<picture><source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg"><img src="./assets/stack.svg" alt="Stack — Front-end: React, Next.js, TypeScript, Tailwind CSS, Redux. Back-end: Node.js, Express, Python, REST APIs. Applied AI: OpenAI API, Anthropic API, Grok API, RAG, fine-tuning, Ollama. Data: PostgreSQL, MongoDB Atlas, SQL, SQLite. Cloud: AWS, WebSocket, queues, PM2. Industrial/IoT: PLC, Modbus, embedded Linux, OTA. Integrations: Stripe, PayPal, Twilio, webhooks." width="100%"/></picture>
+
+<br/>
+
+<div align="center"><sub>© Inam Ul Rehman · Last updated December 7, 2026</sub></div>
