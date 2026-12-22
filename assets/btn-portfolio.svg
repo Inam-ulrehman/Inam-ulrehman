@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="124" height="44" viewBox="0 0 124 44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>:root{--bg:#0b0d12;--fg:#f5f7fa;--mut:#8b93a3;--ln:#232836;--ac:#fb923c;--ac2:#fbbf24}
-@media (prefers-color-scheme:light){:root{--bg:#ffffff;--fg:#0b0d12;--mut:#5a6272;--ln:#e4e7ee;--ac:#c2410c;--ac2:#b45309}}</style>
+<style>:root{--bg:#18262e;--fg:#eff1ec;--mut:#a9b6b8;--ln:#2e3f47;--ac:#f08a6c;--ac2:#e2b84a}
+@media (prefers-color-scheme:light){:root{--bg:#eff1ec;--fg:#18262e;--mut:#4f5d64;--ln:#c3cac1;--ac:#4f5d64;--ac2:#18262e}}</style>
 <rect x="1" y="1" width="122" height="42" rx="21" fill="var(--bg)" stroke="var(--ln)" stroke-width="1.5"/>
 <g transform="translate(16,12)" fill="none" stroke="var(--fg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="9"/><path d="M1 10h18M10 1c3 3 3 15 0 18M10 1c-3 3-3 15 0 18"/></g>
 <text x="74" y="28" text-anchor="middle" fill="var(--fg)" font-size="14.5" font-weight="600">Portfolio</text>
