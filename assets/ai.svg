@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" viewBox="0 0 1200 484" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>:root{--bg:#0b0d12;--card:#11141b;--fg:#f5f7fa;--mut:#8b93a3;--ln:#232836;--p:#fb923c;--s:#fbbf24}
-@media (prefers-color-scheme:light){:root{--bg:#ffffff;--card:#f6f8fb;--fg:#0b0d12;--mut:#5a6272;--ln:#e4e7ee;--p:#c2410c;--s:#b45309}}
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" viewBox="0 0 1200 484" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>:root{--bg:#18262e;--card:#213139;--fg:#eff1ec;--mut:#a9b6b8;--ln:#2e3f47;--p:#f08a6c;--s:#e2b84a}
+@media (prefers-color-scheme:light){:root{--bg:#eff1ec;--card:#e1e5de;--fg:#18262e;--mut:#4f5d64;--ln:#c3cac1;--p:#4f5d64;--s:#18262e}}
 .f{opacity:0;animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}@keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
 .l{opacity:0;animation:fade .4s ease-out forwards}@keyframes fade{to{opacity:1}}
 .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
